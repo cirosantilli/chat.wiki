@@ -1,3 +1,3 @@
 Backlinks:
 
-- 2017-03: https://zhuanlan.zhihu.com/p/25600138 , I commented "I'm here too" (there were 40 comments), and OP immediately blocked me. Lol.
+- 2017-03: https://zhuanlan.zhihu.com/p/25600138 , I commented "I'm here too" (there were 40 comments), and OP immediately blocked me. Lol. Cannot web archive it, so screenshot: https://goo.gl/photos/natxLeMY6tqoDWcd7
